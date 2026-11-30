@@ -1,5 +1,11 @@
 # OctoAcme Project Management Docs
 
+This README is the central entry point for OctoAcme's project management guidance. OctoAcme projects follow a customer-first, iterative, and data-informed lifecycle with clear ownership, named Project Manager and Product Manager roles, and an emphasis on psychological safety. Work begins with initiation to validate the problem, outcomes, stakeholders, success metrics, and initial risks, then moves through planning of scope, backlog, milestones, dependencies, and resource needs.
+
+During execution, teams deliver small, testable increments using a project board, regular standups and delivery reviews, automated quality checks, PR and approval conventions, and visible metrics. Risks and dependencies are tracked and communicated through scheduled updates and tiered escalation. Releases use documented deployment and rollback practices, followed by retrospective learning and continuous improvement. Roles and responsibilities keep developers, product managers, project managers, QA, and stakeholders aligned throughout the lifecycle.
+
+## Process Documentation
+=======
 ## About OctoAcme's project management processes
 
 OctoAcme uses a customer-first, iterative, and evidence-based approach to deliver cross-functional projects. Each project has named Project Manager and Product Lead ownership, with developers, QA/testing, stakeholders, and other contributors working toward clear outcomes. Work progresses from initiation through planning, execution, release, and close, with the Project Charter/One-pager, prioritized backlog, acceptance criteria, risk register, and retrospective actions providing lightweight, shared control points.
